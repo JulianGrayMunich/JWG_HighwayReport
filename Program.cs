@@ -473,9 +473,7 @@ namespace jwgTrackGeometry
 
                     //Console.ReadKey();
 
-                    gnaSpreadsheetAPI.writeDeltasToHistoricWorksheet(strMasterWorkbookFullPath, strHistoricDataWorksheet, iFirstHistoricDataRow, deltas, strTimeBlockEndLocal);
-
-
+                    gnaSpreadsheetAPI.JWG_writeDeltasToHistoricWorksheet(strMasterWorkbookFullPath, strProjectDataWorksheet, strHistoricDataWorksheet, iFirstHistoricDataRow, deltas);
                     #endregion
 
                     #region Create the chart
